@@ -1,7 +1,7 @@
 # Hi 👋, I'm Aïcha
 
 **Salesforce Developer · IT Infrastructure · DevOps & Security**
-📍 Paris/Marseille, France — open to remote and/or relocation
+📍 Paris, France — open to remote and/or relocation
 
 ---
 
@@ -40,7 +40,7 @@ response runbooks, CSP & HTTP header hardening, supply-chain hygiene
 
 ## Portfolio & writing
 
-**🔗 [Portfolio →](https://portfolio-next-one-gold.vercel.app/en)** —
+**🔗 [Portfolio →](https://aicha-imene-dahoumane-portfolio.vercel.app/en)** —
 Salesforce + IT Ops projects, available in **English, French and Spanish**.
 
 **📝 55 technical articles**, each published in all three languages —
@@ -52,7 +52,7 @@ nonce-based CSP with `strict-dynamic`, full CI (lint · typecheck · unit ·
 Playwright E2E with axe · Lighthouse · gitleaks · OpenSSF Scorecard),
 SHA-pinned GitHub Actions, trilingual i18n and SEO.
 
-📌 **[portfolio-next](https://github.com/Aiyeesha/portfolio-next)** — Next.js 16,
+📌 **[Aicha-Imene-DAHOUMANE-Portfolio.dev](https://github.com/Aiyeesha/Aicha-Imene-DAHOUMANE-Portfolio.dev)** — Next.js 16,
 React 19, TypeScript, Tailwind, Supabase.
 
 ---
@@ -105,8 +105,8 @@ React 19, TypeScript, Tailwind, Supabase.
 
 ## Get in touch
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/REMPLACER-PAR-VOTRE-SLUG)
+- 💼 [LinkedIn](https://www.linkedin.com/in/a%C3%AFcha-im%C3%A8ne-dahoumane/)
 - 📫 [ai.dahoumane@gmail.com](mailto:ai.dahoumane@gmail.com)
-- 🌐 [Portfolio](https://portfolio-next-one-gold.vercel.app/en)
+- 🌐 [Portfolio](https://aicha-imene-dahoumane-portfolio.vercel.app/en)
 
 🇫🇷 Français (natif) · 🇬🇧 English (C1+) · 🇪🇸 Español
