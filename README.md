@@ -1,7 +1,7 @@
 # Hi 👋, I'm Aïcha
 
 **Salesforce Developer · IT Infrastructure · DevOps & Security**
-📍 Paris/Marseille, France — open to remote and/or relocation
+📍 Paris, France — open to remote and/or relocation
 
 ---
 
