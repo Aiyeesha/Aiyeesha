@@ -1,112 +1,175 @@
-# Hi 👋, I'm Aïcha
+<div align="center">
 
-**Salesforce Developer · IT Infrastructure · DevOps & Security**
-📍 Paris, France — open to remote and/or relocation
+# Aïcha Imène DAHOUMANE
 
----
+### Développeuse Salesforce & Infrastructure
 
-## The profile in one line
+*Du CRM aux serveurs, réseaux et pipelines qui l'entourent.*
 
-I build on Salesforce **and** I run the infrastructure underneath it.
+📍 Val-d'Oise (95), Île-de-France &nbsp;·&nbsp; 🟢 Disponible immédiatement &nbsp;·&nbsp; 💼 CDI
 
-Most Salesforce developers stop at the org boundary. Most sysadmins never
-touch Apex. I work on both sides — which means I can design an integration,
-deploy the pipeline that ships it, harden the server it talks to, and read
-the logs when it breaks at 2am.
+<a href="https://aicha-imene-dahoumane-portfolio.vercel.app/fr"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge"></a>
+<a href="https://www.linkedin.com/in/a%C3%AFcha-im%C3%A8ne-dahoumane"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-334155?style=for-the-badge"></a>
+<a href="mailto:ai.dahoumane@proton.me"><img alt="Email" src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=protonmail&logoColor=white"></a>
 
-That combination is what my projects are built to demonstrate.
+**[Français](#français) &nbsp;·&nbsp; [English](#english)**
 
----
-
-## What I actually do
-
-**Salesforce** — Apex (classes, triggers, batch & queueable jobs), Lightning
-Web Components, SOQL/SOSL optimisation, Flows, REST/Platform Events
-integrations, sharing & visibility model.
-→ 10+ Apex classes, triggers and batch jobs in production · 20+ Flows built,
-cutting manual workload by ~30%.
-
-**Infrastructure & Sysadmin** — Windows Server 2022, Active Directory, GPO,
-DNS/DHCP, pfSense, Hyper-V, Linux hardening, PowerShell automation.
-
-**DevOps & Cloud** — GitHub Actions, Docker, Vercel, Heroku, Supabase,
-CI/CD pipelines for Salesforce (SFDX, scratch orgs, unlocked packages).
-
-**Security / Blue Team** — log analysis, MITRE ATT&CK-based triage, incident
-response runbooks, CSP & HTTP header hardening, supply-chain hygiene
-(SHA-pinned actions, secret scanning, OpenSSF Scorecard).
+</div>
 
 ---
 
-## Portfolio & writing
+## Français
 
-**🔗 [Portfolio →](https://aicha-imene-dahoumane-portfolio.vercel.app/en)** —
-Salesforce + IT Ops projects, available in **English, French and Spanish**.
+Développeuse Salesforce pendant 3 ans chez LD Digitales, après deux formations en informatique, systèmes et réseaux (TAI et TSSR). Depuis, je continue à pratiquer l'infrastructure dans mes labs personnels.
 
-**📝 55 technical articles**, each published in all three languages —
-Apex patterns, governor limits, LWC performance, Linux hardening,
-Active Directory, Docker, Next.js, SIEM basics.
+> **Je cherche un poste où Salesforce et l'infrastructure se croisent.**<br>
+> Administratrice et développeuse Salesforce · Administratrice systèmes et réseaux orientée DevOps
 
-The portfolio repo itself is public and is part of the demonstration:
-nonce-based CSP with `strict-dynamic`, full CI (lint · typecheck · unit ·
-Playwright E2E with axe · Lighthouse · gitleaks · OpenSSF Scorecard),
-SHA-pinned GitHub Actions, trilingual i18n and SEO.
+### 💼 Expérience
 
-📌 **[Aicha-Imene-DAHOUMANE-Portfolio.dev](https://github.com/Aiyeesha/Aicha-Imene-DAHOUMANE-Portfolio.dev)** — Next.js 16,
-React 19, TypeScript, Tailwind, Supabase.
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+**☁️ Salesforce · LD Digitales**<br><sub>Octobre 2023 à novembre 2026 · alternance, puis CDI</sub>
 
-## Background & credentials
+- 20+ classes Apex, 20+ Flows, composants LWC
+- Intégrations, CI/CD avec Salesforce CLI et GitHub Actions
+- Traitements automatisés sur deux projets : de plusieurs heures à environ 30 minutes
 
-- **Salesforce Developer @ LD Digitales** — fully remote
-- ~2 years as junior systems & network administrator before moving to Salesforce
-  (the infrastructure side never went away — it became the differentiator)
-- **RNCP Level 6** — Application Developer (OpenClassrooms)
-- **RNCP Level 5** — Systems & Networks Technician · **RNCP Level 4** — IT Support
-- **Trailhead Expeditioner** · **Linguaskill Cambridge C1+**
-- Currently working toward Salesforce Platform Developer I and the
-  Sharing & Visibility / Identity & Access Management track
+</td>
+<td width="50%" valign="top">
 
----
+**🖥️ Systèmes et réseaux · MIDRANGE Group**<br><sub>2023 · deux stages d'un mois</sub>
 
-## Tech
+- 264 postes Dell déployés, dont 200 via Windows Autopilot
+- Windows Server 2022, Active Directory
+- Support d'un parc de 50+ postes
+
+</td>
+</tr>
+</table>
+
+### 🎓 Systèmes et réseaux : formations et pratique continue
+
+| Période | Étape | Contenu |
+|:--|:--|:--|
+| Janv. à juil. 2022 | **TAI**, Technicienne d'Assistance Informatique<br><sub>RNCP 4 · GRETA du Val d'Oise</sub> | Support utilisateur, matériel, Windows 10, réseau, Active Directory, VirtualBox. Stage chez Global Info. |
+| Oct. 2022 à juin 2023 | **TSSR**, Technicienne Supérieure Systèmes & Réseaux<br><sub>RNCP 5 · GRETA du Val d'Oise</sub> | Réseaux, virtualisation, sécurité, supervision. [Lab Windows Server 2022](https://aicha-imene-dahoumane-portfolio.vercel.app/fr/projects/it-ops-virtualization-lab) (AD DS, DNS, DHCP, WDS/PXE). Deux stages chez MIDRANGE Group. |
+| Depuis | **Pratique personnelle**<br><sub>Labs, sur mon temps libre</sub> | Mon emploi suivant était dans Salesforce, mais j'ai continué de mon côté : Windows Server, Linux, [pfSense et Squid](https://aicha-imene-dahoumane-portfolio.vercel.app/fr/projects/it-ops-network-security), [honeypot Cowrie](https://aicha-imene-dahoumane-portfolio.vercel.app/fr/projects/homelab-cowrie-honeypot). |
+
+### 🚀 Projets à regarder
+
+Mon travail en poste est confidentiel. Ces projets sont des projets de formation ou personnels, et chacun l'indique.
+
+| Projet | Nature | À voir |
+|:--|:--|:--|
+| **[Legarant-AXG](https://aicha-imene-dahoumane-portfolio.vercel.app/fr/projects/legarant-axg-salesforce-deployment)** | Formation (RNCP 6) | Apex REST et application Heroku (Node.js, PostgreSQL) reliées par Heroku Connect |
+| **[iDEM Connect](https://github.com/Aiyeesha/iDEM-Connect)** | Formation (RNCP 6) | Backend Apex : trigger-handler, batch, scheduler, 90 % de couverture |
+| **[FASHA](https://github.com/Aiyeesha/FASHA)** | Formation (RNCP 6) | Correction et refactoring d'un backend Apex pour les traitements en masse |
+| **[Ce portfolio](https://github.com/Aiyeesha/Aicha-Imene-DAHOUMANE-Portfolio.dev)** | Personnel | Next.js, CI, supervision quotidienne, tests d'accessibilité, trois langues |
+| **[Incident Response Playbook](https://github.com/Aiyeesha/incident-response-playbook)** | Personnel | 7 procédures de réponse aux incidents, en français et en anglais |
+
+### 🛠️ Compétences
 
 **Salesforce**
-![Apex](https://img.shields.io/badge/Apex-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
-![LWC](https://img.shields.io/badge/Lightning%20Web%20Components-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
-![SOQL](https://img.shields.io/badge/SOQL-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
-![SF CLI](https://img.shields.io/badge/SF%20CLI-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
 
-**Web & Application**
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+<img alt="Apex" src="https://img.shields.io/badge/Apex-0891B2?style=flat-square"> <img alt="Flows" src="https://img.shields.io/badge/Flows-0891B2?style=flat-square"> <img alt="LWC" src="https://img.shields.io/badge/LWC-0891B2?style=flat-square"> <img alt="SOQL" src="https://img.shields.io/badge/SOQL-0891B2?style=flat-square"> <img alt="CRUD / FLS" src="https://img.shields.io/badge/CRUD%20%2F%20FLS-0891B2?style=flat-square"> <img alt="REST / SOAP" src="https://img.shields.io/badge/REST%20%2F%20SOAP-0891B2?style=flat-square"> <img alt="Salesforce CLI" src="https://img.shields.io/badge/Salesforce%20CLI-0891B2?style=flat-square">
 
-**Infrastructure & DevOps**
-![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=flat-square&logo=windows&logoColor=white)
-![Active Directory](https://img.shields.io/badge/Active%20Directory-0078D6?style=flat-square&logo=microsoft&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![pfSense](https://img.shields.io/badge/pfSense-212121?style=flat-square&logo=pfsense&logoColor=white)
+**Systèmes et réseaux**
 
-**Data**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+<img alt="Windows Server" src="https://img.shields.io/badge/Windows%20Server-7C3AED?style=flat-square"> <img alt="Active Directory" src="https://img.shields.io/badge/Active%20Directory-7C3AED?style=flat-square"> <img alt="GPO" src="https://img.shields.io/badge/GPO-7C3AED?style=flat-square"> <img alt="DNS / DHCP" src="https://img.shields.io/badge/DNS%20%2F%20DHCP-7C3AED?style=flat-square"> <img alt="Linux" src="https://img.shields.io/badge/Linux-7C3AED?style=flat-square&logo=linux&logoColor=white"> <img alt="pfSense" src="https://img.shields.io/badge/pfSense-7C3AED?style=flat-square&logo=pfsense&logoColor=white"> <img alt="VMware" src="https://img.shields.io/badge/VMware-7C3AED?style=flat-square"> <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-7C3AED?style=flat-square">
+
+**DevOps et développement**
+
+<img alt="Git" src="https://img.shields.io/badge/Git-334155?style=flat-square&logo=git&logoColor=white"> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-334155?style=flat-square&logo=githubactions&logoColor=white"> <img alt="Heroku" src="https://img.shields.io/badge/Heroku-334155?style=flat-square"> <img alt="Vercel" src="https://img.shields.io/badge/Vercel-334155?style=flat-square&logo=vercel&logoColor=white"> <img alt="Docker (notions)" src="https://img.shields.io/badge/Docker%20%28notions%29-334155?style=flat-square&logo=docker&logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-334155?style=flat-square&logo=javascript&logoColor=white"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-334155?style=flat-square&logo=typescript&logoColor=white"> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-334155?style=flat-square&logo=nodedotjs&logoColor=white"> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-334155?style=flat-square&logo=postgresql&logoColor=white">
+
+### 📜 Diplômes, certifications et langues
+
+- ✅ **Salesforce Certified Platform Foundations** (décembre 2026)
+- 📅 **Salesforce Platform Administrator** : examen prévu en janvier 2027
+- 🎓 **RNCP 6**, Développeur Concepteur Logiciel (OpenClassrooms, 2025) · **RNCP 5**, TSSR (2023) · **RNCP 4**, TAI (2022)
+- 🌍 Français (natif) · Anglais (C1 en compréhension orale, B2 en lecture, Linguaskill) · Espagnol (B1) · Italien (A1)
 
 ---
 
-## Get in touch
+## English
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/a%C3%AFcha-im%C3%A8ne-dahoumane/)
-- 📫 [ai.dahoumane@gmail.com](mailto:ai.dahoumane@gmail.com)
-- 🌐 [Portfolio](https://aicha-imene-dahoumane-portfolio.vercel.app/en)
+Salesforce Developer for 3 years at LD Digitales, after two training programmes in IT support, systems and networks (TAI and TSSR). I have kept practising infrastructure in my personal labs ever since.
 
-🇫🇷 Français (natif) · 🇬🇧 English (C1+) · 🇪🇸 Español
+> **I am looking for a role where Salesforce and infrastructure meet.** Available immediately, open to relocation.<br>
+> Salesforce Administrator & Developer · DevOps-oriented Systems & Network Administrator
+
+### 💼 Experience
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**☁️ Salesforce · LD Digitales**<br><sub>October 2023 to November 2026 · work-study, then permanent contract</sub>
+
+- 20+ Apex classes, 20+ Flows, LWC components
+- Integrations, CI/CD with Salesforce CLI and GitHub Actions
+- Automated processing on two projects: from several hours to about 30 minutes
+
+</td>
+<td width="50%" valign="top">
+
+**🖥️ Systems and networks · MIDRANGE Group**<br><sub>2023 · two one-month internships</sub>
+
+- 264 Dell workstations deployed, 200 of them through Windows Autopilot
+- Windows Server 2022, Active Directory
+- Support for 50+ workstations
+
+</td>
+</tr>
+</table>
+
+### 🎓 Systems and networks: training and ongoing practice
+
+| Period | Step | Content |
+|:--|:--|:--|
+| Jan. to July 2022 | **TAI**, IT Support Technician<br><sub>RNCP Level 4 · GRETA du Val d'Oise</sub> | User support, hardware, Windows 10, networking, Active Directory, VirtualBox. Internship at Global Info. |
+| Oct. 2022 to June 2023 | **TSSR**, Systems & Networks Technician<br><sub>RNCP Level 5 · GRETA du Val d'Oise</sub> | Networking, virtualisation, security, monitoring. [Windows Server 2022 lab](https://aicha-imene-dahoumane-portfolio.vercel.app/en/projects/it-ops-virtualization-lab) (AD DS, DNS, DHCP, WDS/PXE). Two internships at MIDRANGE Group. |
+| Since then | **Personal practice**<br><sub>Labs, on my own time</sub> | My next job was in Salesforce, but I kept practising: Windows Server, Linux, [pfSense and Squid](https://aicha-imene-dahoumane-portfolio.vercel.app/en/projects/it-ops-network-security), [Cowrie honeypot](https://aicha-imene-dahoumane-portfolio.vercel.app/en/projects/homelab-cowrie-honeypot). |
+
+### 🚀 Projects worth a look
+
+My professional work is confidential. These are training or personal projects, and each one says so.
+
+| Project | Type | What to look at |
+|:--|:--|:--|
+| **[Legarant-AXG](https://aicha-imene-dahoumane-portfolio.vercel.app/en/projects/legarant-axg-salesforce-deployment)** | Training (RNCP 6) | Apex REST and a Heroku app (Node.js, PostgreSQL) connected through Heroku Connect |
+| **[iDEM Connect](https://github.com/Aiyeesha/iDEM-Connect)** | Training (RNCP 6) | Apex backend: trigger-handler, batch, scheduler, 90% coverage |
+| **[FASHA](https://github.com/Aiyeesha/FASHA)** | Training (RNCP 6) | Fixing and refactoring an Apex backend for bulk processing |
+| **[This portfolio](https://github.com/Aiyeesha/Aicha-Imene-DAHOUMANE-Portfolio.dev)** | Personal | Next.js, CI, daily monitoring, accessibility tests, three languages |
+| **[Incident Response Playbook](https://github.com/Aiyeesha/incident-response-playbook)** | Personal | 7 incident response procedures, in French and English |
+
+### 🛠️ Skills
+
+**Salesforce**
+
+<img alt="Apex" src="https://img.shields.io/badge/Apex-0891B2?style=flat-square"> <img alt="Flows" src="https://img.shields.io/badge/Flows-0891B2?style=flat-square"> <img alt="LWC" src="https://img.shields.io/badge/LWC-0891B2?style=flat-square"> <img alt="SOQL" src="https://img.shields.io/badge/SOQL-0891B2?style=flat-square"> <img alt="CRUD / FLS" src="https://img.shields.io/badge/CRUD%20%2F%20FLS-0891B2?style=flat-square"> <img alt="REST / SOAP" src="https://img.shields.io/badge/REST%20%2F%20SOAP-0891B2?style=flat-square"> <img alt="Salesforce CLI" src="https://img.shields.io/badge/Salesforce%20CLI-0891B2?style=flat-square">
+
+**Systems and networks**
+
+<img alt="Windows Server" src="https://img.shields.io/badge/Windows%20Server-7C3AED?style=flat-square"> <img alt="Active Directory" src="https://img.shields.io/badge/Active%20Directory-7C3AED?style=flat-square"> <img alt="GPO" src="https://img.shields.io/badge/GPO-7C3AED?style=flat-square"> <img alt="DNS / DHCP" src="https://img.shields.io/badge/DNS%20%2F%20DHCP-7C3AED?style=flat-square"> <img alt="Linux" src="https://img.shields.io/badge/Linux-7C3AED?style=flat-square&logo=linux&logoColor=white"> <img alt="pfSense" src="https://img.shields.io/badge/pfSense-7C3AED?style=flat-square&logo=pfsense&logoColor=white"> <img alt="VMware" src="https://img.shields.io/badge/VMware-7C3AED?style=flat-square"> <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-7C3AED?style=flat-square">
+
+**DevOps and development**
+
+<img alt="Git" src="https://img.shields.io/badge/Git-334155?style=flat-square&logo=git&logoColor=white"> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-334155?style=flat-square&logo=githubactions&logoColor=white"> <img alt="Heroku" src="https://img.shields.io/badge/Heroku-334155?style=flat-square"> <img alt="Vercel" src="https://img.shields.io/badge/Vercel-334155?style=flat-square&logo=vercel&logoColor=white"> <img alt="Docker (basics)" src="https://img.shields.io/badge/Docker%20%28basics%29-334155?style=flat-square&logo=docker&logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-334155?style=flat-square&logo=javascript&logoColor=white"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-334155?style=flat-square&logo=typescript&logoColor=white"> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-334155?style=flat-square&logo=nodedotjs&logoColor=white"> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-334155?style=flat-square&logo=postgresql&logoColor=white">
+
+### 📜 Education, certifications and languages
+
+- ✅ **Salesforce Certified Platform Foundations** (December 2026)
+- 📅 **Salesforce Platform Administrator**: exam scheduled for January 2027
+- 🎓 **RNCP Level 6**, Software Developer (OpenClassrooms, 2025) · **RNCP Level 5**, TSSR (2023) · **RNCP Level 4**, TAI (2022)
+- 🌍 French (native) · English (C1 listening, B2 reading, Linguaskill) · Spanish (B1) · Italian (A1)
+
+---
+
+<div align="center">
+
+📫 [ai.dahoumane@proton.me](mailto:ai.dahoumane@proton.me) &nbsp;·&nbsp; 🌐 [Portfolio FR](https://aicha-imene-dahoumane-portfolio.vercel.app/fr) · [EN](https://aicha-imene-dahoumane-portfolio.vercel.app/en) · [ES](https://aicha-imene-dahoumane-portfolio.vercel.app/es)
+
+</div>
