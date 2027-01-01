@@ -31,7 +31,7 @@ Développeuse Salesforce pendant 3 ans chez LD Digitales, après deux formations
 <tr>
 <td width="50%" valign="top">
 
-**☁️ Salesforce · LD Digitales**<br><sub>Octobre 2023 à novembre 2026 · alternance, puis CDI</sub>
+**☁️ Salesforce · LD Digitales**<br><sub>Octobre 2023 à décembre 2026 · alternance, puis CDI</sub>
 
 - 20+ classes Apex, 20+ Flows, composants LWC
 - Intégrations, CI/CD avec Salesforce CLI et GitHub Actions
@@ -106,7 +106,7 @@ Salesforce Developer for 3 years at LD Digitales, after two training programmes 
 <tr>
 <td width="50%" valign="top">
 
-**☁️ Salesforce · LD Digitales**<br><sub>October 2023 to November 2026 · work-study, then permanent contract</sub>
+**☁️ Salesforce · LD Digitales**<br><sub>October 2023 to December 2026 · work-study, then permanent contract</sub>
 
 - 20+ Apex classes, 20+ Flows, LWC components
 - Integrations, CI/CD with Salesforce CLI and GitHub Actions
