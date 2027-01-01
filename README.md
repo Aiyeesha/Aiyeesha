@@ -66,7 +66,7 @@ Le code de mon travail en poste est confidentiel. Ces projets sont des projets d
 | Projet | Nature | À voir |
 |:--|:--|:--|
 | **[Legarant-AXG](https://github.com/Aiyeesha/legarant-axg)** | Formation (RNCP 6) | Apex REST et application Heroku (Node.js, PostgreSQL) reliées par Heroku Connect, tests automatiques · [étude de cas](https://aicha-imene-dahoumane-portfolio.vercel.app/fr/projects/legarant-axg-salesforce-deployment) |
-| **[iDEM Connect](https://github.com/Aiyeesha/iDEM-Connect)** | Formation (RNCP 6) | Backend Apex : trigger-handler, batch, scheduler, 90 % de couverture |
+| **[iDEM Connect](https://github.com/Aiyeesha/iDEM-Connect)** | Formation (RNCP 6) | Backend Apex : trigger-handler, batch, scheduler, 91 % de couverture |
 | **[FASHA](https://github.com/Aiyeesha/Optimisez-un-backend-Apex)** | Formation (RNCP 6) | Correction et refactoring d'un backend Apex pour les traitements en masse |
 | **[Ce portfolio](https://github.com/Aiyeesha/Aicha-Imene-DAHOUMANE-Portfolio.dev)** | Personnel | Next.js, CI, supervision quotidienne, tests d'accessibilité, trois langues |
 | **[Incident Response Playbook](https://github.com/Aiyeesha/incident-response-playbook)** | Personnel | 7 procédures de réponse aux incidents, en français et en anglais |
@@ -142,7 +142,7 @@ The code of my professional work is confidential. These are training or personal
 | Project | Type | What to look at |
 |:--|:--|:--|
 | **[Legarant-AXG](https://github.com/Aiyeesha/legarant-axg)** | Training (RNCP 6) | Apex REST and a Heroku app (Node.js, PostgreSQL) connected through Heroku Connect, automated tests · [case study](https://aicha-imene-dahoumane-portfolio.vercel.app/en/projects/legarant-axg-salesforce-deployment) |
-| **[iDEM Connect](https://github.com/Aiyeesha/iDEM-Connect)** | Training (RNCP 6) | Apex backend: trigger-handler, batch, scheduler, 90% coverage |
+| **[iDEM Connect](https://github.com/Aiyeesha/iDEM-Connect)** | Training (RNCP 6) | Apex backend: trigger-handler, batch, scheduler, 91% coverage |
 | **[FASHA](https://github.com/Aiyeesha/Optimisez-un-backend-Apex)** | Training (RNCP 6) | Fixing and refactoring an Apex backend for bulk processing |
 | **[This portfolio](https://github.com/Aiyeesha/Aicha-Imene-DAHOUMANE-Portfolio.dev)** | Personal | Next.js, CI, daily monitoring, accessibility tests, three languages |
 | **[Incident Response Playbook](https://github.com/Aiyeesha/incident-response-playbook)** | Personal | 7 incident response procedures, in French and English |
