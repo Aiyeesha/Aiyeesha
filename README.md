@@ -36,6 +36,7 @@ Développeuse Salesforce pendant 3 ans chez LD Digitales, après deux formations
 - Traitements automatisés sur deux projets : de plusieurs heures à environ 30 minutes
 - 20+ classes Apex, 20+ Flows, composants LWC
 - Intégrations, CI/CD avec Salesforce CLI et GitHub Actions
+- En complément : informatique interne, sauvegardes et support aux utilisateurs
 - [Ce que j'ai fait, sans détail confidentiel](https://aicha-imene-dahoumane-portfolio.vercel.app/fr/projects/ld-digitales-salesforce-automation)
 
 </td>
@@ -57,7 +58,7 @@ Développeuse Salesforce pendant 3 ans chez LD Digitales, après deux formations
 |:--|:--|:--|
 | Janv. à juil. 2022 | **TAI**, Technicienne d'Assistance Informatique<br><sub>RNCP 4 · GRETA du Val d'Oise</sub> | Support utilisateur, matériel, Windows 10, réseau, Active Directory, VirtualBox. Stage chez Global Info. |
 | Oct. 2022 à juin 2023 | **TSSR**, Technicienne Supérieure Systèmes & Réseaux<br><sub>RNCP 5 · GRETA du Val d'Oise</sub> | Réseaux, virtualisation, sécurité, supervision. [Lab Windows Server 2022](https://aicha-imene-dahoumane-portfolio.vercel.app/fr/projects/it-ops-virtualization-lab) (AD DS, DNS, DHCP, WDS/PXE). Deux stages chez MIDRANGE Group. |
-| Depuis | **Pratique personnelle**<br><sub>Labs, sur mon temps libre</sub> | Mon emploi suivant était dans Salesforce, mais j'ai continué de mon côté : Windows Server, Linux, [pfSense et Squid](https://aicha-imene-dahoumane-portfolio.vercel.app/fr/projects/it-ops-network-security), [honeypot Cowrie](https://aicha-imene-dahoumane-portfolio.vercel.app/fr/projects/homelab-cowrie-honeypot). |
+| Depuis | **Pratique personnelle**<br><sub>Labs, sur mon temps libre</sub> | En plus de mes tâches IT Ops en poste, je pratique sur mon temps libre : virtualisation, réseau, scripting, Windows Server, Linux, [pfSense et Squid](https://aicha-imene-dahoumane-portfolio.vercel.app/fr/projects/it-ops-network-security), [honeypot Cowrie](https://aicha-imene-dahoumane-portfolio.vercel.app/fr/projects/homelab-cowrie-honeypot). Une partie de ces labs n'est pas publiée, pour des raisons de sécurité. |
 
 ### 🚀 Projets à regarder
 
@@ -112,6 +113,7 @@ Salesforce Developer for 3 years at LD Digitales, after two training programmes 
 - Automated processing on two projects: from several hours to about 30 minutes
 - 20+ Apex classes, 20+ Flows, LWC components
 - Integrations, CI/CD with Salesforce CLI and GitHub Actions
+- In addition: internal IT, backups and user support
 - [What I did, without confidential details](https://aicha-imene-dahoumane-portfolio.vercel.app/en/projects/ld-digitales-salesforce-automation)
 
 </td>
@@ -133,7 +135,7 @@ Salesforce Developer for 3 years at LD Digitales, after two training programmes 
 |:--|:--|:--|
 | Jan. to July 2022 | **TAI**, IT Support Technician<br><sub>RNCP Level 4 · GRETA du Val d'Oise</sub> | User support, hardware, Windows 10, networking, Active Directory, VirtualBox. Internship at Global Info. |
 | Oct. 2022 to June 2023 | **TSSR**, Systems & Networks Technician<br><sub>RNCP Level 5 · GRETA du Val d'Oise</sub> | Networking, virtualisation, security, monitoring. [Windows Server 2022 lab](https://aicha-imene-dahoumane-portfolio.vercel.app/en/projects/it-ops-virtualization-lab) (AD DS, DNS, DHCP, WDS/PXE). Two internships at MIDRANGE Group. |
-| Since then | **Personal practice**<br><sub>Labs, on my own time</sub> | My next job was in Salesforce, but I kept practising: Windows Server, Linux, [pfSense and Squid](https://aicha-imene-dahoumane-portfolio.vercel.app/en/projects/it-ops-network-security), [Cowrie honeypot](https://aicha-imene-dahoumane-portfolio.vercel.app/en/projects/homelab-cowrie-honeypot). |
+| Since then | **Personal practice**<br><sub>Labs, on my own time</sub> | On top of my IT Ops tasks at work, I practise on my own time: virtualisation, networking, scripting, Windows Server, Linux, [pfSense and Squid](https://aicha-imene-dahoumane-portfolio.vercel.app/en/projects/it-ops-network-security), [Cowrie honeypot](https://aicha-imene-dahoumane-portfolio.vercel.app/en/projects/homelab-cowrie-honeypot). Some of these labs are not published, for security reasons. |
 
 ### 🚀 Projects worth a look
 
