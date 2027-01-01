@@ -31,7 +31,7 @@ Développeuse Salesforce pendant 3 ans chez LD Digitales, après deux formations
 <tr>
 <td width="50%" valign="top">
 
-**☁️ Salesforce · LD Digitales**<br><sub>Octobre 2023 à novembre 2026 · alternance, puis CDI</sub>
+**☁️ Salesforce · LD Digitales**<br><sub>Octobre 2023 à décembre 2026 · alternance, puis CDI</sub>
 
 - 20+ classes Apex, 20+ Flows, composants LWC
 - Intégrations, CI/CD avec Salesforce CLI et GitHub Actions
@@ -64,7 +64,7 @@ Mon travail en poste est confidentiel. Ces projets sont des projets de formation
 
 | Projet | Nature | À voir |
 |:--|:--|:--|
-| **[Legarant-AXG](https://aicha-imene-dahoumane-portfolio.vercel.app/fr/projects/legarant-axg-salesforce-deployment)** | Formation (RNCP 6) | Apex REST et application Heroku (Node.js, PostgreSQL) reliées par Heroku Connect |
+| **[Legarant-AXG](https://github.com/Aiyeesha/legarant-axg)** | Formation (RNCP 6) | Apex REST et application Heroku (Node.js, PostgreSQL) reliées par Heroku Connect, tests automatiques · [étude de cas](https://aicha-imene-dahoumane-portfolio.vercel.app/fr/projects/legarant-axg-salesforce-deployment) |
 | **[iDEM Connect](https://github.com/Aiyeesha/iDEM-Connect)** | Formation (RNCP 6) | Backend Apex : trigger-handler, batch, scheduler, 90 % de couverture |
 | **[FASHA](https://github.com/Aiyeesha/Optimisez-un-backend-Apex)** | Formation (RNCP 6) | Correction et refactoring d'un backend Apex pour les traitements en masse |
 | **[Ce portfolio](https://github.com/Aiyeesha/Aicha-Imene-DAHOUMANE-Portfolio.dev)** | Personnel | Next.js, CI, supervision quotidienne, tests d'accessibilité, trois langues |
@@ -106,7 +106,7 @@ Salesforce Developer for 3 years at LD Digitales, after two training programmes 
 <tr>
 <td width="50%" valign="top">
 
-**☁️ Salesforce · LD Digitales**<br><sub>October 2023 to November 2026 · work-study, then permanent contract</sub>
+**☁️ Salesforce · LD Digitales**<br><sub>October 2023 to December 2026 · work-study, then permanent contract</sub>
 
 - 20+ Apex classes, 20+ Flows, LWC components
 - Integrations, CI/CD with Salesforce CLI and GitHub Actions
@@ -139,7 +139,7 @@ My professional work is confidential. These are training or personal projects, a
 
 | Project | Type | What to look at |
 |:--|:--|:--|
-| **[Legarant-AXG](https://aicha-imene-dahoumane-portfolio.vercel.app/en/projects/legarant-axg-salesforce-deployment)** | Training (RNCP 6) | Apex REST and a Heroku app (Node.js, PostgreSQL) connected through Heroku Connect |
+| **[Legarant-AXG](https://github.com/Aiyeesha/legarant-axg)** | Training (RNCP 6) | Apex REST and a Heroku app (Node.js, PostgreSQL) connected through Heroku Connect, automated tests · [case study](https://aicha-imene-dahoumane-portfolio.vercel.app/en/projects/legarant-axg-salesforce-deployment) |
 | **[iDEM Connect](https://github.com/Aiyeesha/iDEM-Connect)** | Training (RNCP 6) | Apex backend: trigger-handler, batch, scheduler, 90% coverage |
 | **[FASHA](https://github.com/Aiyeesha/Optimisez-un-backend-Apex)** | Training (RNCP 6) | Fixing and refactoring an Apex backend for bulk processing |
 | **[This portfolio](https://github.com/Aiyeesha/Aicha-Imene-DAHOUMANE-Portfolio.dev)** | Personal | Next.js, CI, daily monitoring, accessibility tests, three languages |
