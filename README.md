@@ -22,8 +22,8 @@
 
 Développeuse Salesforce pendant 3 ans chez LD Digitales, après deux formations en informatique, systèmes et réseaux (TAI et TSSR). Depuis, je continue à pratiquer l'infrastructure dans mes labs personnels.
 
-> **Je cherche un poste où Salesforce et l'infrastructure se croisent.**<br>
-> Administratrice et développeuse Salesforce · Administratrice systèmes et réseaux orientée DevOps
+> **Je suis ouverte aux postes qui correspondent à mon profil hybride.**<br>
+> Administratrice, développeuse ou consultante Salesforce · Administratrice systèmes et réseaux orientée DevOps · Cybersécurité (niveau débutant)
 
 ### 💼 Expérience
 
@@ -33,9 +33,10 @@ Développeuse Salesforce pendant 3 ans chez LD Digitales, après deux formations
 
 **☁️ Salesforce · LD Digitales**<br><sub>Octobre 2023 à décembre 2026 · alternance, puis CDI</sub>
 
+- Traitements automatisés sur deux projets : de plusieurs heures à environ 30 minutes
 - 20+ classes Apex, 20+ Flows, composants LWC
 - Intégrations, CI/CD avec Salesforce CLI et GitHub Actions
-- Traitements automatisés sur deux projets : de plusieurs heures à environ 30 minutes
+- [Ce que j'ai fait, sans détail confidentiel](https://aicha-imene-dahoumane-portfolio.vercel.app/fr/projects/ld-digitales-salesforce-automation)
 
 </td>
 <td width="50%" valign="top">
@@ -60,7 +61,7 @@ Développeuse Salesforce pendant 3 ans chez LD Digitales, après deux formations
 
 ### 🚀 Projets à regarder
 
-Mon travail en poste est confidentiel. Ces projets sont des projets de formation ou personnels, et chacun l'indique.
+Le code de mon travail en poste est confidentiel. Ces projets sont des projets de formation ou personnels, et chacun l'indique.
 
 | Projet | Nature | À voir |
 |:--|:--|:--|
@@ -97,8 +98,8 @@ Mon travail en poste est confidentiel. Ces projets sont des projets de formation
 
 Salesforce Developer for 3 years at LD Digitales, after two training programmes in IT support, systems and networks (TAI and TSSR). I have kept practising infrastructure in my personal labs ever since.
 
-> **I am looking for a role where Salesforce and infrastructure meet.** Available immediately, open to relocation.<br>
-> Salesforce Administrator & Developer · DevOps-oriented Systems & Network Administrator
+> **I am open to roles that match my hybrid profile.** Available immediately, open to relocation.<br>
+> Salesforce Administrator, Developer or Consultant · DevOps-oriented Systems & Network Administrator · Cybersecurity (beginner level)
 
 ### 💼 Experience
 
@@ -108,9 +109,10 @@ Salesforce Developer for 3 years at LD Digitales, after two training programmes 
 
 **☁️ Salesforce · LD Digitales**<br><sub>October 2023 to December 2026 · work-study, then permanent contract</sub>
 
+- Automated processing on two projects: from several hours to about 30 minutes
 - 20+ Apex classes, 20+ Flows, LWC components
 - Integrations, CI/CD with Salesforce CLI and GitHub Actions
-- Automated processing on two projects: from several hours to about 30 minutes
+- [What I did, without confidential details](https://aicha-imene-dahoumane-portfolio.vercel.app/en/projects/ld-digitales-salesforce-automation)
 
 </td>
 <td width="50%" valign="top">
@@ -135,7 +137,7 @@ Salesforce Developer for 3 years at LD Digitales, after two training programmes 
 
 ### 🚀 Projects worth a look
 
-My professional work is confidential. These are training or personal projects, and each one says so.
+The code of my professional work is confidential. These are training or personal projects, and each one says so.
 
 | Project | Type | What to look at |
 |:--|:--|:--|
